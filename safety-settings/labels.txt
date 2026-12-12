@@ -1,0 +1,34 @@
+# Apps' own NSFW switches (owner, 2026-11-26, after Harry: "force the applications' built-in NSFW
+# restrictions and prevent users from turning them off"). While "Block adult content" is on, a screen
+# of that app that shows one of these labels as a whole label is blocked, so the switch can't be
+# changed. Format: <app>|<label as the app shows it>. <app> is telegram (every Telegram app), reddit
+# or discord. Matching ignores case, "&" vs "and" and punctuation. Not phone-checked yet (2026-11-27):
+# correct wording here and publish the pack, no app update needed.
+
+# Telegram: Settings > Privacy and Security > Sensitive content; the 18+ prompt in channels.
+# 2026-11-28: not shown on the owner's account (Telegram shows it only to accounts allowed to change
+# it), so these are still unchecked. Telegram X has no such option and exposes almost no text.
+telegram|Disable filtering
+telegram|Show sensitive content
+telegram|Sensitive content
+telegram|Always show 18+ media
+
+# Reddit: Settings > View options (checked on the Xiaomi 2026-11-28: the first two labels below).
+reddit|Show mature content
+reddit|Blur mature media until you tap to view it
+reddit|Show mature content (I'm over 18)
+reddit|Blur mature images
+reddit|Blur mature (18+) images and media
+reddit|Mature content
+
+# Discord: User Settings > Content & Social.
+discord|Sensitive media
+discord|Filter sensitive media
+discord|Allow access to age-restricted servers
+discord|Age-restricted servers
+telegram|Show 18+ Content
+
+# Telegram's Downloads list (owner 2026-12-01, Harry). Kept for 1.0.37 and older, which have no
+# TelegramDownloadsDetector (2026-12-11); newer apps check the detector first. Remove once the
+# version after 1.0.37 is in production (owner 2026-12-11).
+telegram|Recently Downloaded

@@ -1,0 +1,12 @@
+# Games the Android picture check treats strictly: one very sure look blocks, nothing adds up
+# (vision/GameApps.kt, owner 2026-12-11 after a realme 1-star review: "it blocked games"). One package
+# name per line; # starts a comment. Shipped inside the app and updated through the signed list packs
+# on lists.blockerflow.net (shared/blocklists/publish.py), so a change here reaches phones without an
+# app update.
+#
+# Most games are found without this list: the game label in their manifest (appCategory="game" or
+# isGame) or a game engine inside the app (Unity, Unreal, Cocos, Godot, GameMaker, libGDX, Defold,
+# Solar2D). Add a game here only when it was blocked by mistake and has neither. Check the package
+# name on Google Play first. Never add adult games: they are blocked outright by the adult apps list.
+# Tales from the Borderlands (Telltale engine, delisted from Play): shirtless scene blocked in 1.0.34, user report 2026-12-11
+com.telltalegames.borderlands100

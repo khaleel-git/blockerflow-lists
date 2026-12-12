@@ -1,0 +1,132 @@
+# Apps the Android picture check (NudeNet) never looks at. One package name per line; # starts a comment.
+# Shipped inside the app and updated through the signed list packs on lists.blockerflow.net
+# (shared/blocklists/publish.py), so a change here reaches phones without an app update.
+#
+# Rules for adding an app (owner, 2026-11-23): its content is curated or the user's own data, not open
+# uploads; nudity is against its rules; it cannot open any file, picture or web page. Check the package
+# name on Google Play (play.google.com/store/apps/details?id=...) before adding it.
+# Never add: email apps (Gmail included), cloud storage and file apps, PDF/EPUB/comic readers,
+# galleries, chats, browsers, social media, app stores, apps with user uploads (Scribd/Everand,
+# Sololearn, MyFitnessPal, Wattpad, Webtoon, Notion, Evernote, Medium, Quizlet, Strava, Goodreads),
+# telecom apps with news or games (MyJio, Airtel Thanks, Jazz World), bank apps with shops (YONO,
+# bob World, Axis Mobile, Nedbank), DigiLocker, Pak Identity.
+# Clocks, calculators, calendars and the main authenticators are already in LookPolicy.SAFE_TOOLS.
+
+
+# E-readers and audiobooks
+com.amazon.kindle
+com.google.android.apps.books
+com.kobobooks.android
+com.overdrive.mobile.android.libby
+com.mytolino.app
+com.audible.application
+
+# Religious
+com.sirma.mobile.bible.android
+com.bible.kids
+com.quran.labs.androidquran
+com.greentech.quran
+com.pakdata.QuranMajeed
+com.bitsmedia.android.muslimpro
+com.athan
+app.hallow.android
+
+# Office documents
+com.google.android.apps.docs.editors.docs
+com.google.android.apps.docs.editors.sheets
+com.google.android.apps.docs.editors.slides
+com.microsoft.office.word
+com.microsoft.office.excel
+com.microsoft.office.powerpoint
+
+# Notes and to-do
+com.google.android.keep
+com.microsoft.office.onenote
+com.samsung.android.app.notes
+md.obsidian
+com.google.android.apps.tasks
+com.microsoft.todos
+com.todoist
+com.ticktick.task
+
+# Learning (anatomy diagrams were a likely wrong-block source)
+org.khanacademy.android
+org.coursera.android
+com.udemy.android
+org.brilliant.android
+com.microblink.photomath
+com.google.android.apps.classroom
+com.babbel.mobile.android.en
+com.duolingo
+com.google.android.apps.translate
+
+# Payments (banks need no list: see LookPolicy.SAFE_TOOLS)
+com.paypal.android.p2pmobile
+com.google.android.apps.walletnfcrel
+com.google.android.apps.nbu.paisa.user
+com.phonepe.app
+net.one97.paytm
+com.revolut.revolut
+
+# Navigation and transport
+com.waze
+de.hafas.android.db
+com.ubercab
+ee.mtakso.client
+com.citymapper.app.release
+
+# Weather
+com.weather.Weather
+com.accuweather.android
+com.miui.weather2
+
+# Health and wellbeing
+com.google.android.apps.fitness
+com.sec.android.app.shealth
+com.calm.android
+com.getsomeheadspace.android
+
+# Banks and digital money (checked on Google Play 2026-11-23)
+com.hdfcbank.android.now
+com.csam.icici.bank.imobile
+com.hbl.android.hblmobilebanking
+invo8.meezan.mb
+de.commerzbanking.mobil
+app.comun.mobile
+capitec.acuity.mobile.prod
+com.alrajhi.aman
+org.npci.erupeeIDFC
+com.axisbank.cbdc
+com.chase.sig.android
+
+# Government and ID
+com.nic.mparivahan
+org.digiyatra.org
+in.gov.uidai.pehchaan
+com.echannels.moismartservices
+
+# Telecom account apps without news or entertainment
+com.jazz.businessworld
+de.telekom.android.customercenter
+
+# Trains, buses, airlines, parking
+cris.org.in.prs.ima
+com.whereismytrain.android
+com.lufthansa.android.lufthansa
+com.goeuro.rosie
+com.yatra.base
+com.winit.airarabia
+com.afklm.mobile.android.gomobile.klm
+com.airfrance.android.dinamoprd
+de.flixbus.app
+ch.sbb.mobile.android.b2c
+net.easypark.android
+
+# Authenticators and password managers (Google, Microsoft, 2FAS, Aegis are in LookPolicy.SAFE_TOOLS)
+com.bitwarden.authenticator
+com.onepassword.android
+com.reneph.passwordsafe
+
+# Children's learning and prayer
+com.solitekids.superapp
+com.solitekids.secilshalat

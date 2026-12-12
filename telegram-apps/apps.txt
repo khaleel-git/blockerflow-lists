@@ -1,0 +1,27 @@
+# Telegram apps (Android package names).
+# A lockdown started in one of them locks all of them for 15 minutes (AppLockdown), so a
+# picture blocked in Telegram cannot be reopened in a fork.
+# Rules: add a package only after checking its Play Store, F-Droid or source page; one per line.
+# Checked 2026-11-26.
+
+# Official
+org.telegram.messenger          # Telegram (Play); NekoX uses this name too
+org.telegram.messenger.web      # Telegram from telegram.org
+org.telegram.messenger.beta     # Telegram beta (official source, .beta suffix)
+org.thunderdog.challegram       # Telegram X (Play, F-Droid)
+
+# Forks
+tw.nekomimi.nekogram            # Nekogram (Play)
+org.telegram.plus               # Plus Messenger (Play)
+uz.unnarsx.cherrygram           # Cherrygram (Play)
+it.octogram.android             # OctoGram (Play)
+com.iMe.android                 # iMe (Play)
+com.exteragram.messenger        # exteraGram (GitHub source, gradle.properties APP_PACKAGE)
+xyz.nextalone.nagram            # Nagram (GitHub source, TMessagesProj/build.gradle)
+top.qwq2333.nullgram            # Nullgram (Play, 2026-11-28)
+ir.ilmili.telegraph             # Graph Messenger / Telegraph (Play, 2026-11-28)
+org.vidogram.messenger          # Vidogram (Play, 2026-11-28)
+app.nicegram                    # Nicegram (Play, 2026-11-28)
+org.telegram.group              # Turrit (Play, 2026-12-01, Harry)
+# Not found on Play (2026-11-28), caught by their org.telegram.ui screens instead: AyuGram, Nnngram,
+# Forkgram, Telegraher, Telega, BGram, MDGram, TurboTel, Turrit.

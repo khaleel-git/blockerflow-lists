@@ -272,6 +272,35 @@ hastalık|cancel|tr
 शिक्षा|cancel|hi
 स्वास्थ्य|cancel|hi
 
+# ---------------- Hindi in Latin letters (how most searches in India are typed; Harry 2026-12-05, B10) ----------------
+# Never strong: words with an everyday meaning or in another language ("chod"/"chhod" = leave, "choot" =
+# "chhoot" discount, Lund, Gand, Niki Lauda); names (Randi) and French "chut" only as context, since one
+# adult term next to an English context word ("sister", "story") already blocks. "chhodna" (to leave) is too
+# common to be a help word alone; "porn chhodna" is one. Two-word strong terms are phrases mostly used for adult videos.
+chudai|strong|hi
+chudaai|strong|hi
+chudayi|strong|hi
+chudwai|strong|hi
+chodai|strong|hi
+antarvasna|strong|hi
+desi bhabhi|strong|hi
+savita bhabhi|strong|hi
+desi mms|strong|hi
+nangi|adult|hi
+gaand|adult|hi
+kamukta|adult|hi
+choot|adult|hi
+lawda|adult|hi
+lavda|adult|hi
+bhabhi|context|hi
+aunty|context|hi
+randi|context|hi
+chut|context|hi
+chhutkara|help|hi
+porn chhodna|help|hi
+porn chhodne|help|hi
+porn ki lat|help|hi
+
 # ---------------- Bengali ----------------
 পর্ন|adult|bn
 চোদা|strong|bn
@@ -511,3 +540,18 @@ dục|cancel|vi
 پورنوگرافی|adult|fa
 порнограф|adult|ru
 порнографі|adult|uk
+# Porn site and studio names missing from the shared English list (owner, 2026-11-13).
+chaturbate|strong|en
+stripchat|strong|en
+bongacams|strong|en
+livejasmin|strong|en
+camsoda|strong|en
+myfreecams|strong|en
+onlyfans|strong|en
+fansly|strong|en
+manyvids|strong|en
+spankbang|strong|en
+eporner|strong|en
+team skeet|strong|en
+fake taxi|strong|en
+digital playground|strong|en
